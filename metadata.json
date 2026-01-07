@@ -1,0 +1,5 @@
+{
+  "name": "AntiGravity BTC Monitor",
+  "description": "A high-performance Bitcoin tracking utility with AI-powered volatility analysis and percentage-based movement alerts.",
+  "requestFramePermissions": []
+}
